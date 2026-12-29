@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>LolPlay: aprende de tus partidas de LoL</title>
+    <meta name="description" content="App gratuita para Windows que analiza tus partidas de League of Legends al terminar y te dice qué mejorar." />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="top">
+      <nav aria-label="Principal">
+        <a class="brand" href="index.html"><img src="favicon.svg" alt="" />LolPlay</a>
+        <a href="#empezar">Cómo empezar</a>
+        <a href="privacidad.html">Privacidad</a>
+        <a href="#english" lang="en">English</a>
+      </nav>
+      <div class="band hero">
+        <h1>Aprende de cada partida de LoL</h1>
+        <p>Cuando acaba una partida, LolPlay te enseña hasta tres errores con el minuto en que pasaron, algo que hiciste bien y un objetivo para la siguiente.</p>
+        <a class="button" href="https://github.com/lolplay-app/lolplay/releases/latest/download/LolPlay-Setup.exe">Descargar para Windows</a>
+        <p class="note">Gratis y sin anuncios. Por ahora, para entrar hace falta invitación.</p>
+      </div>
+    </header>
+
+    <main>
+      <section class="band first">
+        <figure class="shot">
+          <img src="img/inicio.jpg" width="1320" height="860" alt="Página principal de LolPlay: rango, gráfica de LP y análisis de la última partida con tres errores, un acierto y un objetivo." />
+          <figcaption>Las capturas de esta página usan una cuenta y partidas inventadas.</figcaption>
+        </figure>
+      </section>
+
+      <section class="band panel">
+        <div class="split">
+          <div>
+            <h2>Consejos que cambian contigo</h2>
+            <p>LolPlay lleva la cuenta de los errores que más repites y te pone un objetivo cada vez. Si lo cumples en 3 de 5 partidas, pasas al siguiente.</p>
+            <p>En cada consejo puedes decir si te sirvió. Los que no te sirven salen menos.</p>
+            <p>Y si falta un dato, no se lo inventa: prefiere enseñarte un solo error demostrado que tres dudosos.</p>
+          </div>
+          <figure class="shot">
+            <img src="img/entrenamiento.jpg" width="1320" height="860" loading="lazy" alt="Entrenamiento: objetivo actual, errores que más se repiten y gráficas de victorias y LP." />
+          </figure>
+        </div>
+      </section>
+
+      <section class="band">
+        <h2>También te ayuda a elegir campeón</h2>
+        <ul class="cols">
+          <li>
+            <h3>En la selección</h3>
+            <p>Sugiere campeones según los picks, los bans y los que mejor llevas. Eliges tú: nunca elige ni banea por ti.</p>
+          </li>
+          <li>
+            <h3>Al terminarla</h3>
+            <p>Te enseña builds, runas y cómo empezar la partida con ese campeón.</p>
+          </li>
+          <li>
+            <h3>Durante la partida</h3>
+            <p>No pone nada encima del juego ni te avisa de nada. El análisis llega cuando acaba.</p>
+          </li>
+        </ul>
+      </section>
+
+      <section class="band light" id="empezar">
+        <h2>Cómo empezar</h2>
+        <ol class="cols">
+          <li>
+            <h3>Instálala</h3>
+            <p>Windows avisará de que el editor es desconocido, porque el instalador no está firmado. Si lo has descargado desde aquí, pulsa «Más información» y «Ejecutar de todas formas».</p>
+          </li>
+          <li>
+            <h3>Entra con Google</h3>
+            <p>Escribe tu Riot ID y tu región. LolPlay nunca te pedirá la contraseña de Riot.</p>
+          </li>
+          <li>
+            <h3>Juega</h3>
+            <p>Deja LolPlay abierta. Al acabar la partida, el análisis aparece solo en un par de minutos.</p>
+          </li>
+        </ol>
+      </section>
+
+      <section class="band english" id="english" lang="en">
+        <h2>About LolPlay, in English</h2>
+        <p>LolPlay is a free, ad-free Windows app that helps players learn from their own League of Legends matches. After each game it shows up to three mistakes backed by match data, one thing done well and one goal for the next game. Goals adapt to what each player repeats most.</p>
+        <p>During champion select it suggests champions and builds. It never picks, bans or plays for the user, and it shows nothing on top of the game during a match.</p>
+        <p>Riot API calls go through our server, which requires login, limits requests per user and caches responses. The API key is never in the app. Each user sees only their own saved data and can delete it at any time from Settings.</p>
+      </section>
+    </main>
+
+    <footer class="band">
+      <nav aria-label="Pie">
+        <a href="privacidad.html">Política de privacidad</a>
+        <a href="condiciones.html">Condiciones de uso</a>
+        <a href="https://github.com/lolplay-app/lolplay">Guía en GitHub</a>
+      </nav>
+      <p lang="en">LolPlay isn't endorsed by Riot Games and doesn't reflect the views or opinions of Riot Games or anyone officially involved in producing or managing Riot Games properties. Riot Games, and all associated properties are trademarks or registered trademarks of Riot Games, Inc.</p>
+    </footer>
+  </body>
+</html>
